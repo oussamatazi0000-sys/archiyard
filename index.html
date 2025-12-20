@@ -56,6 +56,32 @@
       color: #020617;
       cursor: pointer;
     }
+    .workspace-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      margin: 50px 0;
+    }
+    .workspace {
+      padding: 40px;
+      width: 300px;
+      text-align: center;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 20px;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .workspace.business {
+      background-color: #1e40af;
+    }
+    .workspace.personal {
+      background-color: #065f46;
+    }
+    .workspace:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
     footer {
       padding: 20px;
       text-align: center;
@@ -84,6 +110,16 @@
   </p>
   <button>Explore Designs</button>
 </section>
+
+<!-- Workspace Selection -->
+<div class="workspace-container">
+  <div class="workspace business" onclick="window.location.href='business.html'">
+    🏢 Work on Business Projects
+  </div>
+  <div class="workspace personal" onclick="window.location.href='personal.html'">
+    🏡 Work on Personal Projects
+  </div>
+</div>
 
 <footer>
   © 2025 ARCHIYARD – All rights reserved
